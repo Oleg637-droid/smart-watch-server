@@ -1,4 +1,5 @@
 require('dotenv').config();
+console.log('DATABASE_URL есть?', process.env.DATABASE_URL ? 'да' : 'НЕТ');
 const express = require('express');
 const { Pool } = require('pg');
 
